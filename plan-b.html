@@ -47,7 +47,7 @@
         <div class="bg-white rounded-xl p-3.5 shadow-sm">
           <div class="text-xs font-bold text-amber-600">🏨 1일차 숙소 (12/18)</div>
           <div class="text-sm font-bold mt-1">제주갤럭시호텔 (제주시)</div>
-          <div class="text-xs text-slate-500">공항 10분 · 동문시장 및 배달/도보 식사</div>
+          <div class="text-xs text-slate-500">19시 도착 · 공항 10분 · 배달/도보 식사</div>
         </div>
         <div class="bg-white rounded-xl p-3.5 shadow-sm">
           <div class="text-xs font-bold text-indigo-600">🏡 2~3일차 숙소 (12/19~21)</div>
@@ -68,10 +68,10 @@
     <!-- Filter Tabs -->
     <div class="flex flex-wrap gap-2 mb-6 no-print" id="dayTabs">
       <button onclick="filterDay('all')" data-day="all" class="tab-btn tab-active px-4 py-2 rounded-lg text-sm font-bold border transition">전체 일정 (4일)</button>
-      <button onclick="filterDay('day1')" data-day="day1" class="tab-btn tab-inactive px-4 py-2 rounded-lg text-sm font-bold border transition">1일차 (12/18 제주시)</button>
+      <button onclick="filterDay('day1')" data-day="day1" class="tab-btn tab-inactive px-4 py-2 rounded-lg text-sm font-bold border transition">1일차 (12/18 도착)</button>
       <button onclick="filterDay('day2')" data-day="day2" class="tab-btn tab-inactive px-4 py-2 rounded-lg text-sm font-bold border transition">2일차 (12/19 애월·협재·안덕)</button>
-      <button onclick="filterDay('day3')" data-day="day3" class="tab-btn tab-inactive px-4 py-2 rounded-lg text-sm font-bold border transition">3일차 (12/20 안덕 집중)</button>
-      <button onclick="filterDay('day4')" data-day="day4" class="tab-btn tab-inactive px-4 py-2 rounded-lg text-sm font-bold border transition">4일차 (12/21 표선·공항)</button>
+      <button onclick="filterDay('day3')" data-day="day3" class="tab-btn tab-inactive px-4 py-2 rounded-lg text-sm font-bold border transition">3일차 (12/20 안덕·대정)</button>
+      <button onclick="filterDay('day4')" data-day="day4" class="tab-btn tab-inactive px-4 py-2 rounded-lg text-sm font-bold border transition">4일차 (12/21 표선·동문시장·공항)</button>
       <button onclick="filterDay('rain')" data-day="rain" class="tab-btn tab-inactive px-4 py-2 rounded-lg text-sm font-bold border transition">☔ 비 올 때 실내 코스</button>
       <button onclick="filterDay('food')" data-day="food" class="tab-btn tab-inactive px-4 py-2 rounded-lg text-sm font-bold border transition">🍚 아이 동반 식당 모음</button>
       <button onclick="filterDay('check')" data-day="check" class="tab-btn tab-inactive px-4 py-2 rounded-lg text-sm font-bold border transition">✅ 준비물 체크리스트</button>
@@ -124,12 +124,11 @@
     const itineraryData = [
       {
         id: 'day1',
-        title: '1일차 · 12월 18일 (금) — 제주 도착 & 동문시장 야시장',
-        subtitle: '렌터카 수령 전날로 택시·도보 이동을 최소화하고 숙소 인근에서 편하게 휴식합니다.',
+        title: '1일차 · 12월 18일 (금) — 19시 제주 도착 & 호텔 휴식',
+        subtitle: '19시 도착·렌터카 수령 전날이라 택시로 호텔까지만 이동하고, 저녁은 배달 위주로 편하게 해결합니다. 동문시장은 4일차 점심으로 옮겼습니다.',
         items: [
-          { time: '17:00 ~ 18:00', badge: '체크인', badgeColor: 'bg-slate-700', place: '제주국제공항 → 제주갤럭시호텔', area: '제주시 용담', desc: '공항에서 택시 약 10분 이동 후 체크인. 8개월 여아 수유 및 짐 정리.', move: '택시 10분', rain: '동일 (실내 체크인)', isRainIndoor: true },
-          { time: '18:00 ~ 19:30', badge: '필수코스', badgeColor: 'bg-teal-600', place: '제주동문시장', area: '제주시 이도1동', desc: '호텔에서 택시 약 10분. 전체 아케이드 지붕형 실내 시장이라 날씨 영향 없음. 3세 남아 간식(오메기떡, 감귤주스) 및 저녁 먹거리 포장.', move: '택시 10분 / 1시간', rain: '전 구간 지붕형 실내 시장 (우천 최적)', isRainIndoor: true },
-          { time: '19:30 ~ 21:00', badge: '저녁식사', badgeColor: 'bg-amber-600', place: '숙소 배달 또는 식당민남매 · 용담밭담', area: '제주시 용담', desc: '① [배달 추천] 동문시장 포장음식 + 배달앱(전복죽, 순살후라이드, 고기국수)으로 객실 내 편한 식사 ② [외식 시] 호텔 도보 1~5분 거리 식당민남매·용담밭담(사골 고기국수/백반) 이용.', move: '도보 1~5분', rain: '배달 또는 도보 1분 이동', isRainIndoor: true }
+          { time: '19:00 ~ 19:40', badge: '체크인', badgeColor: 'bg-slate-700', place: '제주국제공항 → 제주갤럭시호텔', area: '제주시 용담', desc: '수하물 수령 후 택시 약 10분 이동해 체크인. 8개월 여아는 택시에 카시트 장착 권장. 수유 및 짐 정리.', move: '택시 10분', rain: '동일 (실내 체크인)', isRainIndoor: true },
+          { time: '19:40 ~ 21:00', badge: '저녁식사', badgeColor: 'bg-amber-600', place: '객실 배달 (기본) 또는 호텔 인근 식당', area: '제주시 용담', desc: '① [배달 추천] 배달앱으로 전복죽·순살후라이드·고기국수 등 안매운 메뉴 ② [외식 시] 호텔 인근 식당민남매·용담밭담(고기국수/백반) — 저녁 마감 시간은 출발 전 전화 확인 ③ [선택] 동문시장 야시장(18:00~24:00) 포장, 택시 약 7분.', move: '배달 / 도보 1~5분', rain: '배달 또는 도보 1분 이동', isRainIndoor: true }
         ]
       },
       {
@@ -149,48 +148,51 @@
       },
       {
         id: 'day3',
-        title: '3일차 · 12월 20일 (일) — 동백꽃·감귤체험·뽀로로테마파크·돌코리숲',
-        subtitle: '방문할 필수 관광지가 모두 안덕면에 밀집해 있어 차량 이동이 5~15분 내외로 매우 여유롭습니다.',
+        title: '3일차 · 12월 20일 (일) — 동백꽃·돌코리숲·뽀로로테마파크·감귤체험',
+        subtitle: '안덕면(카멜리아힐·돌코리숲·뽀로로)을 먼저 돌고, 조명이 켜지는 17시 무렵 대정읍 어린왕자감귤밭으로 이동합니다. 차량 이동은 구간당 10~20분입니다.',
         items: [
-          { time: '09:30 ~ 11:30', badge: '필수코스', badgeColor: 'bg-teal-600', place: '카멜리아 힐', area: '안덕면 상창리', desc: '12월 동백꽃 절정 시기. 유모차 이동이 가능한 평탄한 산책로 위주로 가족사진 촬영.', move: '차량 15분 / 1시간40분', rain: '세계자동차&피아노 박물관 (3세 남아 자동차 테마)', isRainIndoor: false },
-          { time: '11:45 ~ 13:00', badge: '점심식사', badgeColor: 'bg-amber-600', place: '제주할망밥상 산방산본점 또는 애월연어 안덕점', area: '안덕면', desc: '제주할망밥상(고등어구이·성게미역국) 또는 애월연어 안덕점(우동·돈가스·유부초밥) 이용.', move: '차량 10분 / 1시간', rain: '실내 식당', isRainIndoor: false },
-          { time: '13:15 ~ 14:30', badge: '필수코스', badgeColor: 'bg-teal-600', place: '어린왕자감귤밭', area: '안덕면 추사로', desc: '감귤 따기 체험 및 알파카·동물 먹이주기 체험으로 3세 남아 만족도가 높은 코스.', move: '차량 10분 / 1시간15분', rain: '피규어뮤지엄 제주 또는 K-아일랜드제주', isRainIndoor: false },
-          { time: '14:50 ~ 17:30', badge: '필수코스', badgeColor: 'bg-teal-600', place: '뽀로로&타요테마파크 제주', area: '안덕면 병악로', desc: '실내 어트랙션과 싱어롱 공연 중심 관람. 수유실·유아휴게실 완비.', move: '차량 15분 / 2시간30분', rain: '전 구역 실내 테마파크 (우천 최적)', isRainIndoor: true },
-          { time: '17:45 ~ 18:30', badge: '필수코스', badgeColor: 'bg-teal-600', place: '돌코리숲', area: '안덕면 서광리', desc: '뽀로로테마파크 인근 곶자왈 숲길 산책(18:00 운영 마감 감안해 뽀로로 관람 시간 조절 권장).', move: '차량 8분 / 45분', rain: '우천 시 생략 후 숙소 휴식 또는 실내 카페', isRainIndoor: false },
-          { time: '19:00 ~ 20:30', badge: '저녁식사', badgeColor: 'bg-amber-600', place: '안덕면 인근 식당 또는 숙소 내 저녁', area: '안덕면', desc: '전날 미방문 식당(삼거리농원/제주할망밥상) 이용 후 마지막 밤 짐 정리.', move: '차량 10분', rain: '숙소 내 식사', isRainIndoor: false }
+          { time: '09:30 ~ 11:00', badge: '필수코스', badgeColor: 'bg-teal-600', place: '카멜리아 힐', area: '안덕면 병악로 166', desc: '12월 중순~1월 애기동백 절정. 12~1월 08:30~18:00 관람. 유모차 이동이 가능한 산책로 위주로 가족사진 촬영(일부 경사 있음).', move: '차량 10~15분 / 1시간30분', rain: '세계자동차&피아노 박물관 (3세 남아 자동차 테마)', isRainIndoor: false },
+          { time: '11:15 ~ 12:30', badge: '필수코스', badgeColor: 'bg-teal-600', place: '돌코리숲', area: '안덕면 중산간서로 1878', desc: '고양이 캐릭터 테마 체험관(실내 돌코리하우스 + 야외 정원·미니기차). 10:00~18:00, 화요일 휴무. 성인 19,000 / 어린이 13,000 / 36개월 미만 무료(증빙). 유모차는 입장구역 반입 불가 → 아기띠 지참.', move: '차량 10분 / 1시간15분', rain: '실내 돌코리하우스 위주 관람', isRainIndoor: true },
+          { time: '12:45 ~ 13:45', badge: '점심식사', badgeColor: 'bg-amber-600', place: '제주할망밥상 산방산본점 또는 애월연어 안덕점', area: '안덕면', desc: '제주할망밥상(고등어구이·성게미역국) 또는 애월연어 안덕점(우동·돈가스·유부초밥) 이용. 영업시간은 출발 전 확인.', move: '차량 10분 / 1시간', rain: '실내 식당', isRainIndoor: false },
+          { time: '14:00 ~ 16:30', badge: '필수코스', badgeColor: 'bg-teal-600', place: '뽀로로&타요테마파크 제주', area: '안덕면 병악로 269', desc: '실내 2천평 + 야외. 10:00~18:00. 외부음식 불가·이유식 반입 가능. 수유실·유아휴게실 완비. 12개월 미만 무료(증빙).', move: '차량 10분 / 2시간30분', rain: '실내존 중심이라 비 와도 OK', isRainIndoor: true },
+          { time: '16:50 ~ 18:00', badge: '필수코스', badgeColor: 'bg-teal-600', place: '어린왕자감귤밭', area: '대정읍 추사로36번길 45-1', desc: '09:30~20:00 연중무휴. 음료 주문 시 동물 먹이주기 무료, 화로 마시멜로, 겨울 감귤따기. 17시 이후 조명 점등으로 분위기 좋음.', move: '차량 20분 / 1시간10분', rain: '실내 귤 카페에서 음료·감귤 구매 / 피규어뮤지엄 제주', isRainIndoor: false },
+          { time: '18:30 ~ 20:00', badge: '저녁식사', badgeColor: 'bg-amber-600', place: '모슬포 부두식당 또는 안덕면 인근 식당', area: '대정읍 / 안덕면', desc: '부두식당(10:00~22:00, 목요일 휴무, 유아의자 — 아이는 고등어구이·갈치국) 또는 전날 미방문 식당(삼거리농원/제주할망밥상) 이용 후 마지막 밤 짐 정리.', move: '차량 10~20분', rain: '실내 식당 / 숙소 내 식사', isRainIndoor: false }
         ]
       },
       {
         id: 'day4',
-        title: '4일차 · 12월 21일 (월) — 표선 보롬왓 & 제주공항 렌터카 반납',
-        subtitle: '오전 체크아웃 후 표선 보롬왓을 관람하고, 15:00 렌터카 반납 시간에 맞춰 공항으로 이동합니다.',
+        title: '4일차 · 12월 21일 (월) — 표선 보롬왓 크리스마스 & 동문시장 점심 & 렌터카 반납',
+        subtitle: '오전 보롬왓 크리스마스 공간을 보고, 동문시장에서 점심·기념품을 챙긴 뒤 15:00 반납 전에 여유 있게 도착합니다.',
         items: [
           { time: '09:00 ~ 10:00', badge: '체크아웃', badgeColor: 'bg-slate-700', place: '안덕 윤성의 숙소 → 표선 보롬왓 이동', area: '안덕 → 표선', desc: 'GV80 트렁크에 짐 적재 후 중산간도로를 따라 표선 보롬왓으로 이동.', move: '차량 45~50분', rain: '드라이브 이동', isRainIndoor: false },
-          { time: '10:00 ~ 11:40', badge: '필수코스', badgeColor: 'bg-teal-600', place: '보롬왓', area: '표선면', desc: '실내 유리온실 식물원(수국/메밀/허브), 트랙터 마차 및 동물 체험. 실내 온실 규모가 커서 비가 와도 관람 가능.', move: '관람 1시간40분', rain: '보롬왓 대형 실내 유리온실 및 카페 구역 이용', isRainIndoor: true },
-          { time: '11:50 ~ 13:00', badge: '점심식사', badgeColor: 'bg-amber-600', place: '할망밥상 표선점 또는 사계바다 제주표선점', area: '표선면', desc: '할망밥상(생선구이·성게미역국) 또는 사계바다(순살 통갈치구이)로 공항 이동 전 든든한 점심.', move: '차량 10분 / 1시간', rain: '실내 식당', isRainIndoor: false },
-          { time: '13:00 ~ 15:00', badge: '반납/출발', badgeColor: 'bg-indigo-600', place: '제주공항 주유·렌터카 반납(15:00) 및 귀가', area: '표선 → 제주시', desc: '번영로 이용 공항 인근 이동(약 50분), 주유 후 15:00 GV80 반납 및 카시트 회수·탑승 수속.', move: '차량 50분 + 반납', rain: '13:00 정시 출발 권장', isRainIndoor: false }
+          { time: '10:00 ~ 11:20', badge: '필수코스', badgeColor: 'bg-teal-600', place: '보롬왓 크리스마스 (Santa\'s Magical Invitation)', area: '표선면 번영로 2350-104', desc: '12월은 크리스마스 테마로 운영(시즌 ~12/31, 10:00~21:00). 대형 비닐하우스 안 트리·크리스마스 연회장, 동물 구경, 깡통기차(맑은 날만 운행). 성인 6,000 / 어린이 4,000 / 아기 무료(블로그 기준).', move: '관람 1시간20분', rain: '비닐하우스 실내 크리스마스 공간·카페 위주', isRainIndoor: true },
+          { time: '11:20 ~ 12:10', badge: '이동', badgeColor: 'bg-indigo-600', place: '보롬왓 → 제주동문시장', area: '표선 → 제주시', desc: '번영로 직행. 아이들은 차에서 낮잠.', move: '차량 약 50분', rain: '드라이브 이동', isRainIndoor: false },
+          { time: '12:10 ~ 13:30', badge: '필수코스', badgeColor: 'bg-teal-600', place: '제주동문시장 (점심 + 기념품)', area: '제주시 관덕로14길 20', desc: '아케이드형 시장이라 비 와도 OK. 전복김밥·고기국수·빵 등 안매운 메뉴로 점심, 오메기떡·감귤 구입 및 택배 발송. 동문공설시장 공영주차장(동문로4길 9) 이용.', move: '관람·식사 1시간20분', rain: '전 구간 지붕형 시장 (우천 최적)', isRainIndoor: true },
+          { time: '13:30 ~ 15:00', badge: '반납/출발', badgeColor: 'bg-indigo-600', place: '주유 → 렌터카 반납(15:00) → 공항', area: '제주시', desc: '주유 후 14:00~14:20 반납 목표, 카시트 회수·탑승 수속. ※ 귀가 항공편이 15시 출발이면 보롬왓을 빼고 반납을 13:30까지 당기세요.', move: '차량 15분 + 반납', rain: '13:30 정시 출발 권장', isRainIndoor: false }
         ]
       }
     ];
 
     const rainTableData = [
-      { area: '1일차 · 제주시', orig: '제주동문시장', alt: '제주동문시장 (그대로 진행)', hours: '08:00~21:00', point: '전 구간 지붕(아케이드) 설치로 우천 시에도 비를 맞지 않고 쇼핑·포장 가능' },
+      { area: '4일차 · 제주시', orig: '제주동문시장', alt: '제주동문시장 (그대로 진행)', hours: '시장 영업시간(야시장 18~24시)', point: '전 구간 지붕(아케이드) 설치로 우천 시에도 비를 맞지 않고 쇼핑·포장 가능' },
       { area: '2일차 · 애월', orig: '아르떼 키즈파크 제주', alt: '아르떼 키즈파크 제주 (그대로 진행)', hours: '10:00~19:00', point: '100% 실내 미디어 키즈파크, 수유실 및 유아 편의시설 완비' },
       { area: '2일차 · 애월', orig: '협재해변 야외 산책', alt: '아르떼뮤지엄 제주', hours: '10:00~20:00', point: '전 구역 평지 실내 전시관으로 유모차 이동이 쾌적하며 3세 남아 시각 자극 풍부' },
       { area: '3일차 · 안덕', orig: '카멜리아 힐', alt: '세계자동차&피아노 박물관', hours: '09:00~18:00', point: '클래식카 실내 전시관 위주 관람으로 3세 남아 호기심 충족' },
-      { area: '3일차 · 안덕', orig: '어린왕자감귤밭', alt: '피규어뮤지엄 제주 / K-아일랜드제주', hours: '09:30~18:00', point: '캐릭터·히어로 피규어 및 실내 착시 포토존으로 비 오는 날 사진 촬영 최적' },
+      { area: '3일차 · 안덕', orig: '돌코리숲 야외 정원', alt: '돌코리숲 실내 돌코리하우스 / 헬로키티아일랜드', hours: '10:00~18:00 / 09:00~18:00', point: '고양이 테마 실내 체험관 위주로 관람, 비가 많이 오면 헬로키티아일랜드(안덕면 한창로 340, 3층 실내)로 전환' },
+      { area: '3일차 · 대정', orig: '어린왕자감귤밭', alt: '감귤밭 실내 카페 / 피규어뮤지엄 제주', hours: '09:30~20:00 / 확인 필요', point: '캐릭터·히어로 피규어 및 실내 착시 포토존으로 비 오는 날 사진 촬영 최적' },
       { area: '3일차 · 안덕', orig: '뽀로로&타요테마파크', alt: '뽀로로&타요테마파크 (그대로 진행)', hours: '10:00~18:00', point: '메인 놀이시설 및 공연장이 실내에 조성되어 날씨 무관 이용 가능' },
-      { area: '4일차 · 표선', orig: '보롬왓 야외초원', alt: '보롬왓 실내 유리온실 구역', hours: '09:00~18:00', point: '대형 실내 온실 식물원 내부에 꽃길과 카페가 있어 우천 시에도 꽃 관람 가능' }
+      { area: '4일차 · 표선', orig: '보롬왓 야외(깡통기차)', alt: '보롬왓 비닐하우스 크리스마스 공간', hours: '10:00~21:00 (시즌 ~12/31)', point: '대형 비닐하우스 안 트리·연회장·카페가 있어 우천 시에도 관람 가능 (깡통기차는 미운행)' }
     ];
 
     const foodListData = [
-      { area: '1일차 저녁 (제주시 용담)', name: '식당민남매 & 용담밭담', kids: '사골 고기국수(고춧가루 제외), 돔베고기, 계란찜, 공기밥', adults: '고기국수, 비빔국수, 백반 정식', tip: '갤럭시호텔 도보 1~5분 거리. 늦은 도착 시 동문시장 포장+배달 병행 추천' },
+      { area: '1일차 저녁 (제주시 용담)', name: '식당민남매 & 용담밭담', kids: '사골 고기국수(고춧가루 제외), 돔베고기, 계란찜, 공기밥', adults: '고기국수, 비빔국수, 백반 정식', tip: '갤럭시호텔 도보 1~5분 거리. 19시 도착이라 저녁 마감 시간 전화 확인 필수, 아니면 배달 추천' },
       { area: '2일차 점심 (애월읍)', name: '더애월 본점 / 장인의집 애월본점', kids: '수제 돈가스, 함박스테이크, 4색 만두전골(백탕)', adults: '흑돼지 돈가스, 해물버섯 만두전골', tip: '더애월은 일요일 휴무이므로 토요일(2일차) 방문 적합, 아기의자 완비' },
       { area: '2~3일차 (안덕면)', name: '안덕식당', kids: '보말죽, 순한 보말칼국수', adults: '보말칼국수, 성게국수', tip: '보말죽은 3세 남아와 8개월 여아(이유식 보조) 모두 먹이기 좋음 (일요일 오후 휴무)' },
       { area: '2~3일차 (안덕면)', name: '제주할망밥상 산방산본점', kids: '고등어구이, 옥돔구이, 성게미역국', adults: '전복뚝배기, 갈치조림', tip: '안매운 생선구이와 미역국 정식으로 아이 반찬 걱정 없는 한식당' },
       { area: '2~3일차 (안덕면)', name: '삼거리농원 제주점', kids: '흑돼지 소금구이, 계란찜, 맑은 된장국', adults: '제주 흑돼지 오겹살·목살', tip: '직원이 고기를 구워주어 아기 두 명을 케어하면서 식사하기 수월함' },
       { area: '3일차 점심 (안덕면)', name: '애월연어 안덕점', kids: '우동, 돈가스, 새우튀김, 유부초밥', adults: '연어덮밥(사케동), 연어초밥', tip: '카멜리아힐·뽀로로테마파크 인근 위치 (15:00~17:00 브레이크타임 주의)' },
-      { area: '4일차 점심 (표선면)', name: '할망밥상 표선점 / 사계바다 제주표선점', kids: '통갈치구이, 고등어구이, 성게미역국', adults: '통갈치조림구이 세트, 전복뚝배기', tip: '보롬왓에서 차량 10분 거리, 공항 출발 전 마지막 식사로 최적' }
+      { area: '3일차 저녁 (대정읍)', name: '모슬포 부두식당', kids: '고등어구이, 갈치국(맑은 국)', adults: '방어·고등어회, 갈치조림', tip: '10:00~22:00, 목요일 휴무, 유아의자 있음. 어린왕자감귤밭에서 차량 10분' },
+      { area: '4일차 점심 (제주시)', name: '제주동문시장 먹거리', kids: '전복김밥, 고기국수, 빵', adults: '고기국수, 흑돼지 꼬치, 딱새우', tip: '렌터카 반납 전 마지막 식사 + 기념품·감귤 택배 발송까지 한 번에' }
     ];
 
     const checklistItems = [
@@ -200,7 +202,7 @@
       { id: 'c4', cat: '8개월 여아', text: '분유, 젖병, 보온병, 세정솔/세제, 이유식 스푼, 턱받이' },
       { id: 'c5', cat: '3세 남아', text: '미끄럼방지 양말 (아르떼 키즈파크, 뽀로로테마파크 입장 필수)' },
       { id: 'c6', cat: '3세 남아', text: '유아용 수저/포크, 식가위, 빨대컵, 휴대용 간식' },
-      { id: 'c7', cat: '외출/계절', text: '유모차(카멜리아힐/보롬왓) + 아기띠(동문시장/우천 시) + 유모차 레인커버' },
+      { id: 'c7', cat: '외출/계절', text: '유모차(카멜리아힐/보롬왓) + 아기띠(동문시장/돌코리숲/우천 시) + 유모차 레인커버' },
       { id: 'c8', cat: '외출/계절', text: '12월 제주 바람 대비 방풍 패딩, 모자, 여벌 옷(기저귀·내복 넉넉히)' },
       { id: 'c9', cat: '사전예약', text: '협재보롬사진관 촬영 예약 / 마미포유 이유식 사전 주문 확인' }
     ];
